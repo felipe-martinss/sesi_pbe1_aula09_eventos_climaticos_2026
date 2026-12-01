@@ -42,6 +42,7 @@ Copie e cole o conteúdo do arquivo `db/script.sql` no shell do MariaDB para cri
 </ul>
 
 # Testes Thunder Client
+## Eventos
   <summary>Resumo Evento</summary>
 <p align="left">
   <img src="./docs/resumo_evento.png" alt="Resumo eventos">
@@ -72,7 +73,8 @@ Copie e cole o conteúdo do arquivo `db/script.sql` no shell do MariaDB para cri
 </p>
   </details>
 
-  
+
+  ## Usuários
 <details>
     <summary>Login Usuário</summary>
 <p align="left">
