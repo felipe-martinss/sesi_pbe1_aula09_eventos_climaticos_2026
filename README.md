@@ -66,9 +66,9 @@ Copie e cole o conteúdo do arquivo `db/script.sql` no shell do MariaDB para cri
 </p>
   </details>
    <details>
-    <summary>Excluir Evento</summary>
+    <summary>Deletar Evento</summary>
 <p align="left">
-  <img src="./docs/excluir_evento.png" alt="Excluir eventos">
+  <img src="./docs/deletar_evento.png" alt="Deletar eventos">
 </p>
   </details>
 
