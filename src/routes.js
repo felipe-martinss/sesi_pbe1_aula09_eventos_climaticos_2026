@@ -9,6 +9,7 @@ const rotaInicial = (req, res) => {
 
 router.get('/',rotaInicial)
 
+router.post('/usuarios/login', usuario.login)
 router.get('/usuarios', usuario.listar)
 router.post('/usuarios', usuario.cadastrar)
 router.delete('/usuarios/:id', usuario.excluir)
