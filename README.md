@@ -42,20 +42,43 @@ Copie e cole o conteúdo do arquivo `db/script.sql` no shell do MariaDB para cri
 </ul>
 
 # Testes Thunder Client
+  <summary>Resumo Evento</summary>
+<p align="left">
+  <img src="./docs/resumo_evento.png" alt="Resumo eventos">
+</p>
+  </details>
 <details>
   <summary>Listar Eventos</summary>
 <p align="left">
   <img src="./docs/listar_eventos.png" alt="Listar eventos">
 </p>
 </details>
-
    <details>
     <summary>Cadastrar Evento</summary>
 <p align="left">
-  <img src="./docs/cadastrar_evento.png" alt="Cadastrar usuário">
+  <img src="./docs/cadastrar_evento.png" alt="Cadastrar eventos">
+</p>
+  </details>
+ <details>
+    <summary>Atualizar Evento</summary>
+<p align="left">
+  <img src="./docs/atualizar_evento.png" alt="Atualizar eventos">
+</p>
+  </details>
+   <details>
+    <summary>Excluir Evento</summary>
+<p align="left">
+  <img src="./docs/excluir_evento.png" alt="Excluir eventos">
 </p>
   </details>
 
+  
+<details>
+    <summary>Login Usuário</summary>
+<p align="left">
+  <img src="./docs/login_usuario.png" alt="Login usuário">
+</p>
+  </details>
   <details>
     <summary>Listar Usuários</summary>
 <p align="left">
@@ -68,5 +91,21 @@ Copie e cole o conteúdo do arquivo `db/script.sql` no shell do MariaDB para cri
   <img src="./docs/cadastrar_usuario.png" alt="Cadastrar usuário">
 </p>
   </details>
+<details>
+    <summary>Atualizar Usuário</summary>
+<p align="left">
+  <img src="./docs/atualizar_usuario.png" alt="Atualizar usuário">
+</p>
+  </details>
+  <details>
+    <summary>Deletar Usuário</summary>
+<p align="left">
+  <img src="./docs/deletar_usuario.png" alt="Deletar usuário">
+</p>
+  </details>
+
+
+
+
 
   
